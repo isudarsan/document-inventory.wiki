@@ -3,3 +3,6 @@
 [Maven Setup](https://github.com/isudarsan/document-inventory/wiki/Apache-Maven-Setup)
 
 [Tomcat 7 Setup](https://github.com/isudarsan/document-inventory/wiki/Apache-Tomcat-7-Setup)
+
+[Solr Data Import from MySQL](https://github.com/isudarsan/document-inventory/wiki/Import-data-from-MySQL-to-Solr
+)
